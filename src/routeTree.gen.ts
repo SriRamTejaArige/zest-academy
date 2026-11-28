@@ -27,12 +27,27 @@ import { Route as CertificatesRouteImport } from './routes/certificates'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DashboardIndexRouteImport } from './routes/dashboard.index'
+import { Route as AlphabetIndexRouteImport } from './routes/alphabet.index'
 import { Route as DashboardTeacherRouteImport } from './routes/dashboard.teacher'
 import { Route as DashboardStudentRouteImport } from './routes/dashboard.student'
 import { Route as DashboardAdminRouteImport } from './routes/dashboard.admin'
 import { Route as CoursesIdRouteImport } from './routes/courses.$id'
 import { Route as AuthRegisterRouteImport } from './routes/auth.register'
 import { Route as AuthLoginRouteImport } from './routes/auth.login'
+import { Route as AlphabetWordBankRouteImport } from './routes/alphabet.word-bank'
+import { Route as AlphabetFlashcardsRouteImport } from './routes/alphabet.flashcards'
+import { Route as AlphabetSpellingIndexRouteImport } from './routes/alphabet.spelling.index'
+import { Route as AlphabetSentencesIndexRouteImport } from './routes/alphabet.sentences.index'
+import { Route as AlphabetPhonicsIndexRouteImport } from './routes/alphabet.phonics.index'
+import { Route as AlphabetFluencyIndexRouteImport } from './routes/alphabet.fluency.index'
+import { Route as AlphabetBlendingIndexRouteImport } from './routes/alphabet.blending.index'
+import { Route as AlphabetAwarenessIndexRouteImport } from './routes/alphabet.awareness.index'
+import { Route as AlphabetSpellingRuleIdRouteImport } from './routes/alphabet.spelling.$ruleId'
+import { Route as AlphabetSentencesLessonIdRouteImport } from './routes/alphabet.sentences.$lessonId'
+import { Route as AlphabetPhonicsLessonIdRouteImport } from './routes/alphabet.phonics.$lessonId'
+import { Route as AlphabetFluencyKitIdRouteImport } from './routes/alphabet.fluency.$kitId'
+import { Route as AlphabetBlendingUnitIdRouteImport } from './routes/alphabet.blending.$unitId'
+import { Route as AlphabetAwarenessSkillIdRouteImport } from './routes/alphabet.awareness.$skillId'
 
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
@@ -124,6 +139,11 @@ const DashboardIndexRoute = DashboardIndexRouteImport.update({
   path: '/dashboard/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AlphabetIndexRoute = AlphabetIndexRouteImport.update({
+  id: '/alphabet/',
+  path: '/alphabet/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DashboardTeacherRoute = DashboardTeacherRouteImport.update({
   id: '/dashboard/teacher',
   path: '/dashboard/teacher',
@@ -154,6 +174,78 @@ const AuthLoginRoute = AuthLoginRouteImport.update({
   path: '/auth/login',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AlphabetWordBankRoute = AlphabetWordBankRouteImport.update({
+  id: '/alphabet/word-bank',
+  path: '/alphabet/word-bank',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetFlashcardsRoute = AlphabetFlashcardsRouteImport.update({
+  id: '/alphabet/flashcards',
+  path: '/alphabet/flashcards',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetSpellingIndexRoute = AlphabetSpellingIndexRouteImport.update({
+  id: '/alphabet/spelling/',
+  path: '/alphabet/spelling/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetSentencesIndexRoute = AlphabetSentencesIndexRouteImport.update({
+  id: '/alphabet/sentences/',
+  path: '/alphabet/sentences/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetPhonicsIndexRoute = AlphabetPhonicsIndexRouteImport.update({
+  id: '/alphabet/phonics/',
+  path: '/alphabet/phonics/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetFluencyIndexRoute = AlphabetFluencyIndexRouteImport.update({
+  id: '/alphabet/fluency/',
+  path: '/alphabet/fluency/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetBlendingIndexRoute = AlphabetBlendingIndexRouteImport.update({
+  id: '/alphabet/blending/',
+  path: '/alphabet/blending/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetAwarenessIndexRoute = AlphabetAwarenessIndexRouteImport.update({
+  id: '/alphabet/awareness/',
+  path: '/alphabet/awareness/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetSpellingRuleIdRoute = AlphabetSpellingRuleIdRouteImport.update({
+  id: '/alphabet/spelling/$ruleId',
+  path: '/alphabet/spelling/$ruleId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetSentencesLessonIdRoute =
+  AlphabetSentencesLessonIdRouteImport.update({
+    id: '/alphabet/sentences/$lessonId',
+    path: '/alphabet/sentences/$lessonId',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AlphabetPhonicsLessonIdRoute = AlphabetPhonicsLessonIdRouteImport.update({
+  id: '/alphabet/phonics/$lessonId',
+  path: '/alphabet/phonics/$lessonId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetFluencyKitIdRoute = AlphabetFluencyKitIdRouteImport.update({
+  id: '/alphabet/fluency/$kitId',
+  path: '/alphabet/fluency/$kitId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetBlendingUnitIdRoute = AlphabetBlendingUnitIdRouteImport.update({
+  id: '/alphabet/blending/$unitId',
+  path: '/alphabet/blending/$unitId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlphabetAwarenessSkillIdRoute =
+  AlphabetAwarenessSkillIdRouteImport.update({
+    id: '/alphabet/awareness/$skillId',
+    path: '/alphabet/awareness/$skillId',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -173,13 +265,28 @@ export interface FileRoutesByFullPath {
   '/quizzes': typeof QuizzesRoute
   '/teachers': typeof TeachersRoute
   '/terms': typeof TermsRoute
+  '/alphabet/flashcards': typeof AlphabetFlashcardsRoute
+  '/alphabet/word-bank': typeof AlphabetWordBankRoute
   '/auth/login': typeof AuthLoginRoute
   '/auth/register': typeof AuthRegisterRoute
   '/courses/$id': typeof CoursesIdRoute
   '/dashboard/admin': typeof DashboardAdminRoute
   '/dashboard/student': typeof DashboardStudentRoute
   '/dashboard/teacher': typeof DashboardTeacherRoute
+  '/alphabet/': typeof AlphabetIndexRoute
   '/dashboard/': typeof DashboardIndexRoute
+  '/alphabet/awareness/$skillId': typeof AlphabetAwarenessSkillIdRoute
+  '/alphabet/blending/$unitId': typeof AlphabetBlendingUnitIdRoute
+  '/alphabet/fluency/$kitId': typeof AlphabetFluencyKitIdRoute
+  '/alphabet/phonics/$lessonId': typeof AlphabetPhonicsLessonIdRoute
+  '/alphabet/sentences/$lessonId': typeof AlphabetSentencesLessonIdRoute
+  '/alphabet/spelling/$ruleId': typeof AlphabetSpellingRuleIdRoute
+  '/alphabet/awareness/': typeof AlphabetAwarenessIndexRoute
+  '/alphabet/blending/': typeof AlphabetBlendingIndexRoute
+  '/alphabet/fluency/': typeof AlphabetFluencyIndexRoute
+  '/alphabet/phonics/': typeof AlphabetPhonicsIndexRoute
+  '/alphabet/sentences/': typeof AlphabetSentencesIndexRoute
+  '/alphabet/spelling/': typeof AlphabetSpellingIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -199,13 +306,28 @@ export interface FileRoutesByTo {
   '/quizzes': typeof QuizzesRoute
   '/teachers': typeof TeachersRoute
   '/terms': typeof TermsRoute
+  '/alphabet/flashcards': typeof AlphabetFlashcardsRoute
+  '/alphabet/word-bank': typeof AlphabetWordBankRoute
   '/auth/login': typeof AuthLoginRoute
   '/auth/register': typeof AuthRegisterRoute
   '/courses/$id': typeof CoursesIdRoute
   '/dashboard/admin': typeof DashboardAdminRoute
   '/dashboard/student': typeof DashboardStudentRoute
   '/dashboard/teacher': typeof DashboardTeacherRoute
+  '/alphabet': typeof AlphabetIndexRoute
   '/dashboard': typeof DashboardIndexRoute
+  '/alphabet/awareness/$skillId': typeof AlphabetAwarenessSkillIdRoute
+  '/alphabet/blending/$unitId': typeof AlphabetBlendingUnitIdRoute
+  '/alphabet/fluency/$kitId': typeof AlphabetFluencyKitIdRoute
+  '/alphabet/phonics/$lessonId': typeof AlphabetPhonicsLessonIdRoute
+  '/alphabet/sentences/$lessonId': typeof AlphabetSentencesLessonIdRoute
+  '/alphabet/spelling/$ruleId': typeof AlphabetSpellingRuleIdRoute
+  '/alphabet/awareness': typeof AlphabetAwarenessIndexRoute
+  '/alphabet/blending': typeof AlphabetBlendingIndexRoute
+  '/alphabet/fluency': typeof AlphabetFluencyIndexRoute
+  '/alphabet/phonics': typeof AlphabetPhonicsIndexRoute
+  '/alphabet/sentences': typeof AlphabetSentencesIndexRoute
+  '/alphabet/spelling': typeof AlphabetSpellingIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -226,13 +348,28 @@ export interface FileRoutesById {
   '/quizzes': typeof QuizzesRoute
   '/teachers': typeof TeachersRoute
   '/terms': typeof TermsRoute
+  '/alphabet/flashcards': typeof AlphabetFlashcardsRoute
+  '/alphabet/word-bank': typeof AlphabetWordBankRoute
   '/auth/login': typeof AuthLoginRoute
   '/auth/register': typeof AuthRegisterRoute
   '/courses/$id': typeof CoursesIdRoute
   '/dashboard/admin': typeof DashboardAdminRoute
   '/dashboard/student': typeof DashboardStudentRoute
   '/dashboard/teacher': typeof DashboardTeacherRoute
+  '/alphabet/': typeof AlphabetIndexRoute
   '/dashboard/': typeof DashboardIndexRoute
+  '/alphabet/awareness/$skillId': typeof AlphabetAwarenessSkillIdRoute
+  '/alphabet/blending/$unitId': typeof AlphabetBlendingUnitIdRoute
+  '/alphabet/fluency/$kitId': typeof AlphabetFluencyKitIdRoute
+  '/alphabet/phonics/$lessonId': typeof AlphabetPhonicsLessonIdRoute
+  '/alphabet/sentences/$lessonId': typeof AlphabetSentencesLessonIdRoute
+  '/alphabet/spelling/$ruleId': typeof AlphabetSpellingRuleIdRoute
+  '/alphabet/awareness/': typeof AlphabetAwarenessIndexRoute
+  '/alphabet/blending/': typeof AlphabetBlendingIndexRoute
+  '/alphabet/fluency/': typeof AlphabetFluencyIndexRoute
+  '/alphabet/phonics/': typeof AlphabetPhonicsIndexRoute
+  '/alphabet/sentences/': typeof AlphabetSentencesIndexRoute
+  '/alphabet/spelling/': typeof AlphabetSpellingIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -254,13 +391,28 @@ export interface FileRouteTypes {
     | '/quizzes'
     | '/teachers'
     | '/terms'
+    | '/alphabet/flashcards'
+    | '/alphabet/word-bank'
     | '/auth/login'
     | '/auth/register'
     | '/courses/$id'
     | '/dashboard/admin'
     | '/dashboard/student'
     | '/dashboard/teacher'
+    | '/alphabet/'
     | '/dashboard/'
+    | '/alphabet/awareness/$skillId'
+    | '/alphabet/blending/$unitId'
+    | '/alphabet/fluency/$kitId'
+    | '/alphabet/phonics/$lessonId'
+    | '/alphabet/sentences/$lessonId'
+    | '/alphabet/spelling/$ruleId'
+    | '/alphabet/awareness/'
+    | '/alphabet/blending/'
+    | '/alphabet/fluency/'
+    | '/alphabet/phonics/'
+    | '/alphabet/sentences/'
+    | '/alphabet/spelling/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -280,13 +432,28 @@ export interface FileRouteTypes {
     | '/quizzes'
     | '/teachers'
     | '/terms'
+    | '/alphabet/flashcards'
+    | '/alphabet/word-bank'
     | '/auth/login'
     | '/auth/register'
     | '/courses/$id'
     | '/dashboard/admin'
     | '/dashboard/student'
     | '/dashboard/teacher'
+    | '/alphabet'
     | '/dashboard'
+    | '/alphabet/awareness/$skillId'
+    | '/alphabet/blending/$unitId'
+    | '/alphabet/fluency/$kitId'
+    | '/alphabet/phonics/$lessonId'
+    | '/alphabet/sentences/$lessonId'
+    | '/alphabet/spelling/$ruleId'
+    | '/alphabet/awareness'
+    | '/alphabet/blending'
+    | '/alphabet/fluency'
+    | '/alphabet/phonics'
+    | '/alphabet/sentences'
+    | '/alphabet/spelling'
   id:
     | '__root__'
     | '/'
@@ -306,13 +473,28 @@ export interface FileRouteTypes {
     | '/quizzes'
     | '/teachers'
     | '/terms'
+    | '/alphabet/flashcards'
+    | '/alphabet/word-bank'
     | '/auth/login'
     | '/auth/register'
     | '/courses/$id'
     | '/dashboard/admin'
     | '/dashboard/student'
     | '/dashboard/teacher'
+    | '/alphabet/'
     | '/dashboard/'
+    | '/alphabet/awareness/$skillId'
+    | '/alphabet/blending/$unitId'
+    | '/alphabet/fluency/$kitId'
+    | '/alphabet/phonics/$lessonId'
+    | '/alphabet/sentences/$lessonId'
+    | '/alphabet/spelling/$ruleId'
+    | '/alphabet/awareness/'
+    | '/alphabet/blending/'
+    | '/alphabet/fluency/'
+    | '/alphabet/phonics/'
+    | '/alphabet/sentences/'
+    | '/alphabet/spelling/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -333,12 +515,27 @@ export interface RootRouteChildren {
   QuizzesRoute: typeof QuizzesRoute
   TeachersRoute: typeof TeachersRoute
   TermsRoute: typeof TermsRoute
+  AlphabetFlashcardsRoute: typeof AlphabetFlashcardsRoute
+  AlphabetWordBankRoute: typeof AlphabetWordBankRoute
   AuthLoginRoute: typeof AuthLoginRoute
   AuthRegisterRoute: typeof AuthRegisterRoute
   DashboardAdminRoute: typeof DashboardAdminRoute
   DashboardStudentRoute: typeof DashboardStudentRoute
   DashboardTeacherRoute: typeof DashboardTeacherRoute
+  AlphabetIndexRoute: typeof AlphabetIndexRoute
   DashboardIndexRoute: typeof DashboardIndexRoute
+  AlphabetAwarenessSkillIdRoute: typeof AlphabetAwarenessSkillIdRoute
+  AlphabetBlendingUnitIdRoute: typeof AlphabetBlendingUnitIdRoute
+  AlphabetFluencyKitIdRoute: typeof AlphabetFluencyKitIdRoute
+  AlphabetPhonicsLessonIdRoute: typeof AlphabetPhonicsLessonIdRoute
+  AlphabetSentencesLessonIdRoute: typeof AlphabetSentencesLessonIdRoute
+  AlphabetSpellingRuleIdRoute: typeof AlphabetSpellingRuleIdRoute
+  AlphabetAwarenessIndexRoute: typeof AlphabetAwarenessIndexRoute
+  AlphabetBlendingIndexRoute: typeof AlphabetBlendingIndexRoute
+  AlphabetFluencyIndexRoute: typeof AlphabetFluencyIndexRoute
+  AlphabetPhonicsIndexRoute: typeof AlphabetPhonicsIndexRoute
+  AlphabetSentencesIndexRoute: typeof AlphabetSentencesIndexRoute
+  AlphabetSpellingIndexRoute: typeof AlphabetSpellingIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -469,6 +666,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DashboardIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/alphabet/': {
+      id: '/alphabet/'
+      path: '/alphabet'
+      fullPath: '/alphabet/'
+      preLoaderRoute: typeof AlphabetIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/dashboard/teacher': {
       id: '/dashboard/teacher'
       path: '/dashboard/teacher'
@@ -511,6 +715,104 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthLoginRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/alphabet/word-bank': {
+      id: '/alphabet/word-bank'
+      path: '/alphabet/word-bank'
+      fullPath: '/alphabet/word-bank'
+      preLoaderRoute: typeof AlphabetWordBankRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/flashcards': {
+      id: '/alphabet/flashcards'
+      path: '/alphabet/flashcards'
+      fullPath: '/alphabet/flashcards'
+      preLoaderRoute: typeof AlphabetFlashcardsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/spelling/': {
+      id: '/alphabet/spelling/'
+      path: '/alphabet/spelling'
+      fullPath: '/alphabet/spelling/'
+      preLoaderRoute: typeof AlphabetSpellingIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/sentences/': {
+      id: '/alphabet/sentences/'
+      path: '/alphabet/sentences'
+      fullPath: '/alphabet/sentences/'
+      preLoaderRoute: typeof AlphabetSentencesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/phonics/': {
+      id: '/alphabet/phonics/'
+      path: '/alphabet/phonics'
+      fullPath: '/alphabet/phonics/'
+      preLoaderRoute: typeof AlphabetPhonicsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/fluency/': {
+      id: '/alphabet/fluency/'
+      path: '/alphabet/fluency'
+      fullPath: '/alphabet/fluency/'
+      preLoaderRoute: typeof AlphabetFluencyIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/blending/': {
+      id: '/alphabet/blending/'
+      path: '/alphabet/blending'
+      fullPath: '/alphabet/blending/'
+      preLoaderRoute: typeof AlphabetBlendingIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/awareness/': {
+      id: '/alphabet/awareness/'
+      path: '/alphabet/awareness'
+      fullPath: '/alphabet/awareness/'
+      preLoaderRoute: typeof AlphabetAwarenessIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/spelling/$ruleId': {
+      id: '/alphabet/spelling/$ruleId'
+      path: '/alphabet/spelling/$ruleId'
+      fullPath: '/alphabet/spelling/$ruleId'
+      preLoaderRoute: typeof AlphabetSpellingRuleIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/sentences/$lessonId': {
+      id: '/alphabet/sentences/$lessonId'
+      path: '/alphabet/sentences/$lessonId'
+      fullPath: '/alphabet/sentences/$lessonId'
+      preLoaderRoute: typeof AlphabetSentencesLessonIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/phonics/$lessonId': {
+      id: '/alphabet/phonics/$lessonId'
+      path: '/alphabet/phonics/$lessonId'
+      fullPath: '/alphabet/phonics/$lessonId'
+      preLoaderRoute: typeof AlphabetPhonicsLessonIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/fluency/$kitId': {
+      id: '/alphabet/fluency/$kitId'
+      path: '/alphabet/fluency/$kitId'
+      fullPath: '/alphabet/fluency/$kitId'
+      preLoaderRoute: typeof AlphabetFluencyKitIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/blending/$unitId': {
+      id: '/alphabet/blending/$unitId'
+      path: '/alphabet/blending/$unitId'
+      fullPath: '/alphabet/blending/$unitId'
+      preLoaderRoute: typeof AlphabetBlendingUnitIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alphabet/awareness/$skillId': {
+      id: '/alphabet/awareness/$skillId'
+      path: '/alphabet/awareness/$skillId'
+      fullPath: '/alphabet/awareness/$skillId'
+      preLoaderRoute: typeof AlphabetAwarenessSkillIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -543,12 +845,27 @@ const rootRouteChildren: RootRouteChildren = {
   QuizzesRoute: QuizzesRoute,
   TeachersRoute: TeachersRoute,
   TermsRoute: TermsRoute,
+  AlphabetFlashcardsRoute: AlphabetFlashcardsRoute,
+  AlphabetWordBankRoute: AlphabetWordBankRoute,
   AuthLoginRoute: AuthLoginRoute,
   AuthRegisterRoute: AuthRegisterRoute,
   DashboardAdminRoute: DashboardAdminRoute,
   DashboardStudentRoute: DashboardStudentRoute,
   DashboardTeacherRoute: DashboardTeacherRoute,
+  AlphabetIndexRoute: AlphabetIndexRoute,
   DashboardIndexRoute: DashboardIndexRoute,
+  AlphabetAwarenessSkillIdRoute: AlphabetAwarenessSkillIdRoute,
+  AlphabetBlendingUnitIdRoute: AlphabetBlendingUnitIdRoute,
+  AlphabetFluencyKitIdRoute: AlphabetFluencyKitIdRoute,
+  AlphabetPhonicsLessonIdRoute: AlphabetPhonicsLessonIdRoute,
+  AlphabetSentencesLessonIdRoute: AlphabetSentencesLessonIdRoute,
+  AlphabetSpellingRuleIdRoute: AlphabetSpellingRuleIdRoute,
+  AlphabetAwarenessIndexRoute: AlphabetAwarenessIndexRoute,
+  AlphabetBlendingIndexRoute: AlphabetBlendingIndexRoute,
+  AlphabetFluencyIndexRoute: AlphabetFluencyIndexRoute,
+  AlphabetPhonicsIndexRoute: AlphabetPhonicsIndexRoute,
+  AlphabetSentencesIndexRoute: AlphabetSentencesIndexRoute,
+  AlphabetSpellingIndexRoute: AlphabetSpellingIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -139,3 +139,18 @@
   background-clip: text;
   color: transparent;
 }
+
+/* ── /alphabet section ───────────────────────────────────────────
+   Reading text uses Andika, a typeface designed for beginning readers
+   (single-storey a and g). Ruled lines under reading text echo an
+   exercise book; they appear only under text a child reads. */
+.font-reading {
+  font-family: "Andika", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 400;
+}
+.ruled {
+  --rule: color-mix(in oklab, var(--foreground) 12%, transparent);
+  line-height: 1.75;
+  background-image: linear-gradient(to bottom, transparent calc(100% - 1px), var(--rule) calc(100% - 1px));
+  background-size: 100% 1.75em;
+}

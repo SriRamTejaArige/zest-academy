@@ -9,6 +9,7 @@ import { signOut } from "@/lib/auth";
 
 const nav = [
   { to: "/courses", label: "Courses" },
+  { to: "/alphabet", label: "Phonics" },
   { to: "/live", label: "Live Classes" },
   { to: "/notes", label: "Notes" },
   { to: "/teachers", label: "Teachers" },
